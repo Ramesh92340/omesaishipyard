@@ -1,0 +1,7 @@
+# Ignore the large videos
+assets/img/marine/first_video.mp4
+assets/img/marine/second_video.mp4
+assets/img/marine/third_video.mp4
+
+# Ignore all admin uploads (Gallery, Team, etc)
+admin/uploads/
