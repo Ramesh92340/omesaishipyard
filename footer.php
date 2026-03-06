@@ -7,7 +7,9 @@
          <div class="col-lg-5 col-md-5 col-12 footer-contact first_footer_logo_div">
            <img src="assets/img/marine/logo.png" alt="Ome Sai Marine" class="img-fluid footer-logo mb-3">
            <p class="footer-description">
-             Specialists in shipbuilding, repair, and marine engineering from Kakinada. Delivering reliable, cost-effective, and trusted marine solutions worldwide. Driven by quality, innovation, and a strong technical team. Building ships, serving oceans, and earning client trust.
+             Specialists in shipbuilding, repair, and marine engineering from Kakinada. Delivering reliable, cost-effective, and 
+              trusted  
+              marine solutions worldwide. Driven by quality, innovation, and a strong technical team. Building ships, serving oceans, and earning client trust.
            </p>
          </div>
 
@@ -99,7 +101,7 @@
 
 
 
- <a href="https://api.whatsapp.com/send?phone=9444021209" style="color: #fff;" class="whatsapp-link" target="_blank">
+ <a href="https://api.whatsapp.com/send?phone=9908113999" style="color: #fff;" class="whatsapp-link" target="_blank">
    <i class="fab fa-whatsapp"></i>
  </a>
 

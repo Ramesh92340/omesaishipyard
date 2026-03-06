@@ -40,7 +40,7 @@
             </div>
             <div class="col-lg-6   col-5">
               <p class="inter_font_black_bold"> <img src="assets/img/marine/telephone.png" class="img-fluid" alt=""> Contact</p>
-              <p class="inter_font_black contact_line_hight">+91 94440 21209</p>
+              <!-- <p class="inter_font_black contact_line_hight">+91 94440 21209</p> -->
               <p class="inter_font_black contact_line_hight"> +91 99081 13999 </p>
 
             </div>
